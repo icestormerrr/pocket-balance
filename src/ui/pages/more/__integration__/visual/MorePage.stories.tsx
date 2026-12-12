@@ -4,7 +4,7 @@ import type {ReactNode} from "react";
 
 import {ThemeProvider} from "@/ui/shared/lib/theme";
 
-import MorePage from ".";
+import MorePage from "../..";
 
 const setTheme = (theme: "dark" | "light") => {
   localStorage.setItem("ui-theme", theme);

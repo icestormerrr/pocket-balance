@@ -1,6 +1,6 @@
 import type {Meta, StoryObj} from "@storybook/react-vite";
 
-import ReportsPage from ".";
+import ReportsPage from "../..";
 
 const reportPeriod = {
   startDate: "2025-03-01T00:00:00.000Z",

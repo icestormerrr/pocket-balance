@@ -1,6 +1,6 @@
 import type {Meta, StoryObj} from "@storybook/react-vite";
 
-import CategoriesPage from ".";
+import CategoriesPage from "../..";
 
 const categories = [
   {

@@ -1,6 +1,6 @@
 import type {Meta, StoryObj} from "@storybook/react-vite";
 
-import TransactionsPage from ".";
+import TransactionsPage from "../..";
 
 const fixture = {
   accounts: [

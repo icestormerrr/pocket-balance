@@ -1,7 +1,7 @@
 import type {Transaction} from "@/core/transaction/domain/Transaction";
 import type {Meta, StoryObj} from "@storybook/react-vite";
 
-import AccountsPage from ".";
+import AccountsPage from "../..";
 
 const populatedAccounts = [
   {
